@@ -8,6 +8,14 @@ The system provides a platform where parents can apply for student admission, vi
 
 The application was developed using PHP, MySQL, HTML, CSS, and JavaScript.
 
+## Problem Statement
+
+Little Stars Preschool requires an organised way to manage its public information, enrollment applications and employment application processes. When these activities are handled through separate communication channels and administrative procedures, accessing information, submitting applications, managing supporting documents and communicating with applicants can become fragmented and inefficient.
+
+Parents and guardians need a convenient way to access school information and submit enrollment applications with the required payment receipts. Individuals seeking employment also need access to available vacancies and a means of submitting their applications and supporting documents. Meanwhile, the school administration needs to maintain website content, manage vacancies, receive notifications about submitted applications and acknowledge applicants without handling each communication process separately.
+
+The Little Stars Preschool Digital Services System was developed to address these challenges by providing a centralised web-based platform for publishing school information, managing website content, receiving enrollment and employment applications, handling uploaded documents and automating application-related email notifications and acknowledgements.
+
 ## Main Features
 
 ### Public Website
