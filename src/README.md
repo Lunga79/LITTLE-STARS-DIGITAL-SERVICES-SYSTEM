@@ -10,8 +10,5 @@ The application is developed using PHP, HTML5, CSS3 and MySQL. The source code i
 - `assets/` – Website style-sheets, scripts and other interface resources.
 - `config/` – Database connection and application configuration files.
 - `pages/` – Public-facing website pages.
-- `images/` – A folder for Image files used by the website such as the logo.
-- `job_uploads/` – A folder needed for Uploaded employment application documents.
-- `uploads/` – A folder for Uploaded enrollment receipts and related files.
 - `vendor/` – Third-party libraries and dependencies.
 
